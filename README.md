@@ -15,8 +15,6 @@
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 ![Socket.io Client](https://img.shields.io/badge/WebSockets-Realtime-25D366?style=for-the-badge&logo=socketdotio&logoColor=white)
 
-![Project Screenshot](screenshots/hero.png)
-*Add a hero screenshot — see [screenshots/SCREENSHOTS_NEEDED.md](screenshots/SCREENSHOTS_NEEDED.md) for the full shot list.*
 
 ---
 

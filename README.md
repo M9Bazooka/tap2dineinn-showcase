@@ -2,7 +2,7 @@
 
 **A QR-based restaurant ordering platform — diners scan, browse, order, track, and pay, all from their table, while restaurants run the floor from a real-time admin and kitchen system.**
 
-🔗 [tap2dineinn.com](https://tap2dineinn.com) · Solo-built, in active development
+🔗 [tap2dineinn.com](https://tap2dineinn.com) · Built on contract for a UK operator, April–May 2026
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
@@ -358,7 +358,7 @@ sequenceDiagram
 
 ## Status & Roadmap
 
-**Status:** Active development — the core ordering, kitchen, admin, payments, and SaaS billing flows are live and running against a deployed demo restaurant (`grand-table`).
+**Status:** Delivered on contract (April–May 2026) — the core ordering, kitchen, admin, payments, and SaaS billing flows are live and running against a deployed demo restaurant (`grand-table`).
 
 **Recently shipped:** an animated marketing/landing page with a live interactive phone-mockup demo, refined CORS/WebSocket configuration for production hosting (Railway + Vercel), and post-payment session cleanup with auto-redirect.
 
